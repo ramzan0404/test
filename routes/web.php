@@ -16,3 +16,4 @@ Route::view('/user-form','test.add-user');
 Route::POST('/add-user', [UserController::class, 'addUser']);
 
 Route::GET('/user-api-test', [UserController::class, 'apiTest']);
+Route::GET('/users', [UserController::class, 'queries']);
