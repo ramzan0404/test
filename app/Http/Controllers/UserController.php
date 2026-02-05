@@ -53,8 +53,6 @@ class UserController extends Controller
         // }else{
         //     return "Data not Deleted";
         // }
-
-
         return view('students.index',['students'=>$result]);
     }
 }
